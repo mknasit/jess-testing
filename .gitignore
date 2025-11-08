@@ -1,0 +1,74 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+
+# test assets (examples)
+tests/data/
+test_resources/
+resources/**
+test/resources
+
+# common large types
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.mp4
+*.avi
+*.bin
+*.iso
+*.dmg
+*.csv
+*.parquet
+*.hdf5
+
+
+# Build & IDE (optional but recommended)
+target/
+out/
+.idea/
+*.iml
+
+# Ignore all test resources contents
+src/test/resources/**
+test/resources/**
+
+# Keep the folder(s) themselves in Git
+!src/test/resources/.gitkeep
+!test/resources/.gitkeep
