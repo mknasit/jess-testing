@@ -72,3 +72,8 @@ test/resources/**
 # Keep the folder(s) themselves in Git
 !src/test/resources/.gitkeep
 !test/resources/.gitkeep
+/src/test/resources/
+
+# Note: src/project_configs.json is a sample template only
+# Actual project configurations should be in src/test/resources/config/projects.json
+# (which is already ignored above)
