@@ -1,0 +1,27 @@
+[
+  {
+    "name": "example-project",
+    "projectDir": "src/test/resources/projects/example-project",
+    "sourceRoots": [
+      "src/main/java"
+    ],
+    "classpathJars": [
+      "target/classes"
+    ],
+    "pkg": "com.example",
+    "limit": -1
+  }
+]
+
+/*
+ * NOTE: This is a SAMPLE configuration file for reference only.
+ * DO NOT COMMIT this file with your actual project configurations.
+ * 
+ * To run the experiment:
+ * 1. Copy this file to: src/test/resources/config/projects.json
+ * 2. Update the paths to match your actual test projects
+ * 3. Add entries for each project you want to analyze
+ * 
+ * Original full configuration with 18 projects has been saved separately.
+ * This file contains only a simple example for reference.
+ */
